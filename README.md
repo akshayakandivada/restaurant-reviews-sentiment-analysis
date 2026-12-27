@@ -45,3 +45,5 @@ Classification Report:
    ```bash
    python sentiment_analysis.py
    ```
+## Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
